@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>penne0238 - Apps & Games</title>
+  <style>
+    :root {
+      --bg: #121212;
+      --card-bg: #1e1e1e;
+      --card-hover: #262626;
+      --text: #ffffff;
+      --text-sub: #b0b0b0;
+      --accent: #ffffff;
+      --border: #333333;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    h1 {
+      font-size: 2.4rem;
+      margin: 0 0 10px;
+      letter-spacing: 1px;
+    }
+    .subtitle {
+      color: var(--text-sub);
+      font-size: 1.1rem;
+    }
+    .section-title {
+      font-size: 1.5rem;
+      margin: 40px 0 20px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 24px;
+      transition: transform 0.2s, background-color 0.2s;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card:hover {
+      background: var(--card-hover);
+      transform: translateY(-2px);
+    }
+    .card h3 {
+      margin-top: 0;
+      font-size: 1.3rem;
+      color: var(--text);
+    }
+    .card p {
+      color: var(--text-sub);
+      font-size: 0.95rem;
+      flex-grow: 1;
+    }
+    .card-links {
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .card-links a {
+      color: var(--text);
+      text-decoration: underline;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .card-links a:hover {
+      color: var(--text-sub);
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      font-size: 0.75rem;
+      font-weight: bold;
+      border-radius: 12px;
+      background-color: #333333;
+      color: #ffffff;
+      margin-bottom: 12px;
+    }
+    .contact-box {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 24px;
+      margin-top: 40px;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      text-align: center;
+      padding: 30px 20px;
+      color: var(--text-sub);
+      font-size: 0.85rem;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>penne0238 Official Portal</h1>
+    <div class="subtitle">Mobile Applications & Game Development</div>
+  </header>
+
+  <div class="container">
+    <h2 class="section-title">Applications & Games (開発作品一覧)</h2>
+
+    <div class="grid">
+      <!-- 万能タイマー -->
+      <div class="card">
+        <div>
+          <span class="badge">Android App</span>
+          <h3>万能タイマー (Multi Timer)</h3>
+          <p>
+            マルチタイマー、ポモドーロ機能、ストップウォッチ、Google カレンダーおよび Google Tasks との連携を備えたオールインワンの時間・タスク管理アプリ。モノクロームのミニマルな機能美を追求。
+          </p>
+        </div>
+        <div class="card-links">
+          <a href="timer-app/">アプリ詳細</a>
+          <a href="timer-app/privacy.html">プライバシーポリシー</a>
+          <a href="timer-app/terms.html">利用規約</a>
+        </div>
+      </div>
+
+      <!-- 今後の作品用プレースホルダー -->
+      <div class="card" style="opacity: 0.7;">
+        <div>
+          <span class="badge" style="background: #2a2a2a;">Coming Soon</span>
+          <h3>Next Project</h3>
+          <p>
+            新作ゲーム・アプリケーションを現在企画・開発中です。公開準備が整い次第、こちらに掲載いたします。
+          </p>
+        </div>
+        <div class="card-links">
+          <span style="color: var(--text-sub); font-size: 0.9rem;">開発進行中</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-box">
+      <h3 style="margin-top: 0;">デベロッパー情報・お問い合わせ (Contact)</h3>
+      <p style="color: var(--text-sub); margin-bottom: 8px;">
+        アプリやゲームに関するご質問、不具合報告、プライバシーに関するお問い合わせは下記メールアドレスまでお願いいたします。
+      </p>
+      <p style="margin: 0;">
+        開発者: <strong>花田 悠太郎 (penne0238)</strong><br>
+        Email: <a href="mailto:hy12815@gmail.com" style="color: #ffffff;">hy12815@gmail.com</a>
+      </p>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2026 penne0238. All rights reserved.
+  </footer>
+
+</body>
+</html>
